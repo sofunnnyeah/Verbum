@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Verbum — личный словарь</title>
+<meta name="description" content="Личное приложение для изучения слов: немецкий, русский, украинский, английский, латынь. Работает офлайн.">
+<meta name="theme-color" content="#f2f4f9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Verbum">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/games.css">
+<link rel="stylesheet" href="css/views.css">
+<link rel="stylesheet" href="css/v2.css">
+<script>
+  // тема до отрисовки, чтобы не мигало белым
+  (function () { var dark = matchMedia('(prefers-color-scheme: dark)').matches; document.documentElement.dataset.theme = dark ? 'dark' : 'light'; })();
+</script>
+</head>
+<body>
+<div id="app"><div class="boot" role="status" aria-live="polite"><span class="boot-logo"><b>Ver</b><b>bum</b></span></div></div>
+<noscript>Для работы приложения нужен JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
